@@ -24,6 +24,7 @@ AI study group pages
 - [The Python Tutorial](https://docs.python.org/3/tutorial/)
 - [The Numpy Quickstart tutorial](https://numpy.org/devdocs/user/quickstart.html)
 - [TensorFlow Tutorials](https://www.tensorflow.org/tutorials): TensorFlow Tutorials. Google Colaboratory를 이용하기에 Web browser에서 실행이 가능하다. 설정 언어에 따라 코드가 다르기 때문에 주의가 필요하다. 영어/한국어 각각의 소스를 확인하는걸 추천드린다.
+- [Pyplot tutorial](https://matplotlib.org/tutorials/introductory/pyplot.html)
 
 ## References
 - [Mastering Markdown](https://guides.github.com/features/mastering-markdown/): Wiki 문서를 작성하려면 Makedown 문법을 알아야 합니다. 간단하니 한번 둘러보세요. 
