@@ -18,4 +18,4 @@ AI study group pages
 ## References
 - [Mastering Markdown](https://guides.github.com/features/mastering-markdown/): Wiki 문서를 작성하려면 Makedown 문법을 알아야 합니다. 간단하니 한번 둘러보세요. 
 - [Google Colaboratory](https://colab.research.google.com/): Web browser에서 Python 코드를 작성하고 실행 할 수 있게 하는 서비스. Google drive와 연결되어 있어 소스 관리도 가능하다.
-- [TensorFlow Tutorials](https://www.tensorflow.org/tutorials): TensorFlow Tutorials. Google Colaboratory를 이용하기에 Web browser에서 실행이 가능하다.
+- [TensorFlow Tutorials](https://www.tensorflow.org/tutorials): TensorFlow Tutorials. Google Colaboratory를 이용하기에 Web browser에서 실행이 가능하다. 설정 언어에 따라 코드가 다르기 때문에 주의가 필요하다. 영어/한국어 각각의 소스를 확인하는걸 추천드린다.
