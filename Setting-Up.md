@@ -8,12 +8,12 @@ macOS > 10.12.6(Sierra) (64 bit)(Not support GPU)
 Windows > 7 (64 bit)(Python 3)
 ```
 
-## Softwares
-- Miniconda3: 0.6G
-- Tensorflow 2.3.0 cpu-only: 1G
-- Matplotlib 3.3.2: 0.1G
-- Juypter 1.0.0, Notebook 6.1.1: 0.7G
-- OpenCV 2 4.4.0: 0.3G
+## List of installation software
+- [Anaconda 3](https://www.anaconda.com/products/individual#Downloads) or [Miniconda 3](https://docs.conda.io/en/latest/miniconda.html) - Package, dependency and environment management
+- [Tensorflow 2.3.0](https://www.tensorflow.org/install) - The core open source library to help you develop and train ML models
+- [Matplotlib 3.3.2](https://matplotlib.org/users/installing.html) - A comprehensive library for creating static, animated, and interactive visualizations in Python
+- [Jupyter Notebook](https://jupyter.readthedocs.io/en/latest/install.html) - An open-source web application that allows you to create and share documents that contain live code, equations, visualizations and narrative text
+- [OpenCV 2 4.4.0](https://pypi.org/project/opencv-python/) - An open source computer vision and machine learning software library
 
 ## Setting up on Linux(Ubuntu 16.04)
 - Check versions
@@ -51,8 +51,8 @@ conda clean --all # clean caches
 conda create --name ml-env python=3.7
 conda activate ml-env
 pip install --upgrade pip
-# pip install --upgrade tensorflow # gpu-support, latest stable version(2.x.x)
-pip install --upgrade tensorflow-cpu # cpu-only, latest stable version(2.x.x)
+pip install --upgrade tensorflow # gpu-support, latest stable version(2.x.x)
+# pip install --upgrade tensorflow-cpu # cpu-only, latest stable version(2.x.x)
 conda clean --all
 ```
 
