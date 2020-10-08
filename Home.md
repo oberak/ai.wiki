@@ -9,7 +9,7 @@ AI study group pages
   + 소스 실행은 하지말고 전체적으로 한 번 보기를 권한다.
   + 관련 강의 자료는 [여기에](https://hunkim.github.io/ml/)
 
-- [Coursera:Machine Learning by Andrew Ng](https://class.coursera.org/ml-003/lecture)
+- [Coursera: Machine Learning by Andrew Ng](https://class.coursera.org/ml-003/lecture)
   + 위 강의의 기초가 된 유명한 강의로 한글자막이 제공된다.
 
 - [Youtube: 인공지능수학 by 조봉한](https://www.youtube.com/channel/UCufMvGtKg2hoTs0h1Ti5cxg)
