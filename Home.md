@@ -18,7 +18,9 @@ AI study group pages
 
 - [Youtube: 인공지능수학 by 조봉한](https://www.youtube.com/channel/UCufMvGtKg2hoTs0h1Ti5cxg)(Kor)
   + 첨볼때는 무슨 홈쇼핑 광고 같았는데, 정말 쉽고(초등학생도 이해할만한) 짧게(10분 내외) 강의해서 깜놀!!
-  + 추천강의: [함수](https://youtu.be/EoUCOihCFG0), [삼각함수1](https://youtu.be/C_UsgRpyrUM), [삼각함수2](https://youtu.be/L8H3oOVCMIE), [미분1](https://youtu.be/t99QiDaFs1c), [미분2](https://youtu.be/qcorAuRQJzA), [미분3](https://youtu.be/OZUCfjg53Cw), [미분4+편미분](https://youtu.be/GX7xxAFfPK4), [적분](https://youtu.be/_g1uP1rkwK8)
+  + [함수](https://youtu.be/EoUCOihCFG0), [삼각함수1](https://youtu.be/C_UsgRpyrUM), [삼각함수2](https://youtu.be/L8H3oOVCMIE)
+  + [미분1](https://youtu.be/t99QiDaFs1c), [미분2](https://youtu.be/qcorAuRQJzA), [미분3](https://youtu.be/OZUCfjg53Cw), [미분4+편미분](https://youtu.be/GX7xxAFfPK4)
+  + [적분](https://youtu.be/_g1uP1rkwK8),
 [정적분](https://youtu.be/uFLUy8iRhEg)
 
 ### Python
