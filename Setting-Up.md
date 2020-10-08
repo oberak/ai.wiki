@@ -1,5 +1,5 @@
 ## System requirements
-for Tensorflow 2.3.0 on September 2020
+for Tensorflow 2.3.0(September 2020)
 ```
 Python 3.5-3.7
 pip > 19.0(need manylinux2010)
