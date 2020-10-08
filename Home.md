@@ -2,6 +2,8 @@
 AI study group pages
 
 ## Lectures
+
+### AI(Artificial Intelligence)
 - [Youtube: 모두를 위한 머신러닝 by 김성](https://www.youtube.com/watch?v=BS6O0zOGX4E&list=PLlMkM4tgfjnLSOjrEJN31gZATbcj_MpUm&index=1)
   + 2016년에 제작된 자료지만 설명이 잘 되어 있다.
   + 15분 내외의 강의, 51강으로 구성되어 있다.
@@ -12,10 +14,17 @@ AI study group pages
 - [Coursera: Machine Learning by Andrew Ng](https://class.coursera.org/ml-003/lecture)
   + 위 강의의 기초가 된 유명한 강의로 한글자막이 제공된다.
 
+### Mathematics
+
 - [Youtube: 인공지능수학 by 조봉한](https://www.youtube.com/channel/UCufMvGtKg2hoTs0h1Ti5cxg)
   + 첨볼때는 무슨 홈쇼핑 광고 같았는데, 정말 쉽고(초등학생도 이해할만한) 짧게(10분 내외) 강의해서 깜놀!!
   + 추천강의: [함수](https://youtu.be/EoUCOihCFG0), [미분1](https://youtu.be/t99QiDaFs1c), [미분2](https://youtu.be/qcorAuRQJzA), [미분3](https://youtu.be/OZUCfjg53Cw), [편미분](https://youtu.be/GX7xxAFfPK4), [적분](https://youtu.be/_g1uP1rkwK8)
+
+### Python
+- [The Python Tutorial](https://docs.python.org/3/tutorial/)
+- [The Numpy Quickstart tutorial](https://numpy.org/devdocs/user/quickstart.html)
+- [TensorFlow Tutorials](https://www.tensorflow.org/tutorials): TensorFlow Tutorials. Google Colaboratory를 이용하기에 Web browser에서 실행이 가능하다. 설정 언어에 따라 코드가 다르기 때문에 주의가 필요하다. 영어/한국어 각각의 소스를 확인하는걸 추천드린다.
+
 ## References
 - [Mastering Markdown](https://guides.github.com/features/mastering-markdown/): Wiki 문서를 작성하려면 Makedown 문법을 알아야 합니다. 간단하니 한번 둘러보세요. 
 - [Google Colaboratory](https://colab.research.google.com/): Web browser에서 Python 코드를 작성하고 실행 할 수 있게 하는 서비스. Google drive와 연결되어 있어 소스 관리도 가능하다.
-- [TensorFlow Tutorials](https://www.tensorflow.org/tutorials): TensorFlow Tutorials. Google Colaboratory를 이용하기에 Web browser에서 실행이 가능하다. 설정 언어에 따라 코드가 다르기 때문에 주의가 필요하다. 영어/한국어 각각의 소스를 확인하는걸 추천드린다.
