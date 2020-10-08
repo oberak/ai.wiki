@@ -1,5 +1,3 @@
-# Glossary 
-
 ## Machine Learning
   - hypothesis function: 가설 함수
   - loss(cost) function: 손실(비용) 함수
