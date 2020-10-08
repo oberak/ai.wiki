@@ -17,3 +17,5 @@ AI study group pages
   + 추천강의: [함수](https://youtu.be/EoUCOihCFG0), [미분1](https://youtu.be/t99QiDaFs1c), [미분2](https://youtu.be/qcorAuRQJzA), [미분3](https://youtu.be/OZUCfjg53Cw), [편미분](https://youtu.be/GX7xxAFfPK4), [적분](https://youtu.be/_g1uP1rkwK8)
 ## References
 - [Mastering Markdown](https://guides.github.com/features/mastering-markdown/): Wiki 문서를 작성하려면 Makedown 문법을 알아야 합니다. 간단하니 한번 둘러보세요. 
+- [Google Colaboratory](https://colab.research.google.com/): Web browser에서 Python 코드를 작성하고 실행 할 수 있게 하는 서비스. Google drive와 연결되어 있어 소스 관리도 가능하다.
+- [TensorFlow Tutorials](https://www.tensorflow.org/tutorials): TensorFlow Tutorials. Google Colaboratory를 이용하기에 Web browser에서 실행이 가능하다.
