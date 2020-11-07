@@ -6,7 +6,8 @@
   - bias: 편향(절편)
   - gradient descent: 경사 하강 법
   - learning rate: 학습률. loss 함수에서 이 값만큼 가중치를 조정하면서 변곡점을 찾는다.
-  - entropy: 불확실성 (uncertainty) 에 대한 척도, degree of suprise, 정보를 최적으로 인코딩하기 위해 필요한 bit수
+  - entropy: 불확실성 (uncertainty) 에 대한 척도, degree of suprise, 정보를 최적으로 인코딩하기 위해 필요한 bit수.
+  - sigmoid: Curved in two directions, like the letter "S",or the Greek ς (sigma).
   - ANN(Artificial Neural Network, 인공신경망): . 사람의 신경망 원리와 구조를 모방하여 만든 기계학습 알고리즘.
   - DNN(Deep Neural Network, 심층 신경망): 입력층(input layer)과 출력층(output layer) 사이에 여러 개의 은닉층(hidden layer)들로 이뤄진 인공신경망
   - CNN(Convolutional Neural Network, 합성곱신경망): Model이 직접 이미지, 비디오, 텍스트 또는 사운드를 분류하는 머신 러닝의 한 유형. 이미지에서 객체, 얼굴, 장면을 인식하기 위해 패턴을 찾는 데 특히 유용
