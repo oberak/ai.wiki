@@ -36,3 +36,4 @@ AI study group pages
 ## References
 - [Mastering Markdown](https://guides.github.com/features/mastering-markdown/)(Eng): Wiki 문서를 작성하려면 Makedown 문법을 알아야 합니다. 간단하니 한번 둘러보세요.
 - [Google Colaboratory](https://colab.research.google.com/)(Eng): Web browser에서 Python 코드를 작성하고 실행 할 수 있게 하는 서비스. Google drive와 연결되어 있어 소스 관리도 가능하다.
+- [Test dataset on kaggle](https://www.kaggle.com/datasets)
