@@ -40,3 +40,5 @@ AI study group pages
 - [Google Colaboratory](https://colab.research.google.com/)(Eng): Web browser에서 Python 코드를 작성하고 실행 할 수 있게 하는 서비스. Google drive와 연결되어 있어 소스 관리도 가능하다.
 - [Test datasets on kaggle](https://www.kaggle.com/datasets)(Eng): ML Test datasets
 - [Tensorflow 2.0 Tutorials](https://wooiljeong.github.io/ml/tf_learning/)(Eng): Linear Regression, Logistic Regression,Multinomial Classification
+- [AI Hub](https://aihub.or.kr/)(Kor): AI 기술 및 제품·서비스 개발에 필요한 AI 인프라(AI 데이터, AI SW API, 컴퓨팅 자원)를 지원 서비스
+- [Natural language processing with deep learning](https://wikidocs.net/book/2155)(Kor): 딥 러닝을 이용한 자연어 처리 입문
